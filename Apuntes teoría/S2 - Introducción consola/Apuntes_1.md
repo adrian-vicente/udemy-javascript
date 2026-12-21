@@ -37,6 +37,7 @@ Cada navegador web tiene una versión de Javascript, esto se debe a que cada uno
     - Un comentario no será ejecutado por el intérprete del lenguaje. Se ignora.
     - Si se quiere la mayor integración posible se recomienda trabajar el ES5.
     - Si la constante es de entorno (Global) se deberá poner en mayúscula.
+    - Cuándo se crea una variable y no se añade un valor tendrá "undefined"
 
 En caso de que se quiere usar características modernas de JS en versiones viejas de JS se utilizan los polyfills.
 
@@ -66,3 +67,5 @@ Eso no quita que no se pueda seguir utilizando "var", esto se hace debido a que 
 ### Trabajar con puntos de depuración (Breakpoints)
 
 Son puntos que se ponen de manera manual en el editor de código o navegador integrado que permite pausar el flujo de ejecución del programa. Permite evaluar y comprobar el funcionamiento del código. 
+
+    - Se puede trabajar desde el editor de código cómo el navegador.

@@ -31,3 +31,7 @@ Ejemplo de uso: console.log('%c Resultado de suma: a + b', 'color:red; font-weig
 Se hace utilizando la propiedad console con el método table. Dentro de usan corchetes para indicar el listado de variables. 
 
 Ejemplo de uso: console.table({a, b, c, d, x});
+
+## Ejecutar un código JS dentro de VSC con node
+
+Se puede hacer ejecutando o dándole a la tecla "F5" dentro del fichero js que tenemos abierto en el editor de código.
