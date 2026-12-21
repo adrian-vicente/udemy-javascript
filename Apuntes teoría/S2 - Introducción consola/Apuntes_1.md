@@ -64,8 +64,54 @@ Son instrucciones que se utilizan para crear o inicializar una variable por prim
 
 Eso no quita que no se pueda seguir utilizando "var", esto se hace debido a que no todos los navegadores no tienen implementada la última versión del ECMAScript.
 
+    - Cuándo se declara con "var" la variable se declara dentro del objeto global window.
+    - El "let" y "const" no sobreescriben las variables del objeto window. 
+    
+##### Tipos de datos primitivos
+
+Los tipos de datos primitivos dentro del lenguaje son: boolean, null, undefined y number (tanto para enteros cómo decimales), strings y symbols (únicos, no puede ser igual a ningún otro valor).
+
+    - Describe el contenido del valor que tiene una variable.
+    - El lenguaje lo interpreta dependiendo cómo se declara. 
+    - Los datos primitivos no son objetos y son inmutables.
+    - Los "null" se suelen considerar objetos en js. Esto por que los navegadores e intérpretes el tipo de un nulo es un objeto.
+
+El principal uso de un symbol es el poder identificar objetos de manera única, nunca habrán 2 symbols iguales.
+
 ### Trabajar con puntos de depuración (Breakpoints)
 
 Son puntos que se ponen de manera manual en el editor de código o navegador integrado que permite pausar el flujo de ejecución del programa. Permite evaluar y comprobar el funcionamiento del código. 
 
     - Se puede trabajar desde el editor de código cómo el navegador.
+
+### El orden y lugar de las importaciones 
+
+Es ideal ponerlo antes del cierre del body, es cuestión de rendimiento aunque existen ocasiones que se puede implementar en el head. 
+
+    - Cuándo se añade al final se le da una falsa sensación de carga al cliente de la app.
+
+### Palabras reservadas dentro del lenguaje 
+
+Son palabras que tienen un uso específico y por lo tanto no se pueden usar en la declaración de variables. Un ejemplo: "function". No puedes declarar una variable con nombre function.
+
+### ¿Qué son los arreglos? 
+
+Son un objeto dentro del lenguaje parecido a una lista de información, contiene un grupo de elementos y no tienen por que ser del mismo tipo de producto. También conocidos por el nombre "array". 
+
+    - Los "arrays" se definen con los corchetes: "[]".
+    - El primer valor de los arreglos es el: "0"
+    - Instrucción inicializar: let arr = new Array(valores); / let arr = [];
+    - Los métodos son funciones propias de los arrays.
+    - Las propiedades son funciones que vienen dentro de los arrays.
+
+## Características del lenguaje 
+
+    - Los "alerts" son un objeto bloqueante. Hasta que no acaba no se ejecuta más code.
+    - Se recomienda una estructura de directorios en la gestión de la aplicación.
+    - Los "prompt" pueden asignarse a variables para obtener su valor.
+    - Cuándo se ejecuta js en node el objeto window es global en esta tecnología.
+    - La diferencia entre '', "", `` se diferencia el size del fichero y su scope.
+    - En los nombres del fichero no se recomiendan espacios.
+    - Los nombres de las variables se recomiendan que sean sencillos y fáciles de entender
+    - En JS cuándo se usa un "." detrás de un string es por que se pretende usar un objeto
+    - Los métodos son instrucciones que se ejecutan poniendo un paréntesis.
