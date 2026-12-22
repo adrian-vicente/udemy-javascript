@@ -115,3 +115,4 @@ Son un objeto dentro del lenguaje parecido a una lista de información, contiene
     - Los nombres de las variables se recomiendan que sean sencillos y fáciles de entender
     - En JS cuándo se usa un "." detrás de un string es por que se pretende usar un objeto
     - Los métodos son instrucciones que se ejecutan poniendo un paréntesis.
+    - En una función si no hay return explícito se devuelve undefined.

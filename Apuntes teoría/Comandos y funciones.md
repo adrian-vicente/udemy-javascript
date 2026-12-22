@@ -212,3 +212,42 @@ Son funciones que se definen dentro de variables o ejecutadas automáticamente, 
     - Ejemplo de uso básico: let saludar = ( nombre = 'Adrián Vicente Vera' ) => {
         console.log(`Hola ${nombre}`);
     };
+
+Las funciones de flecha si solamente tienen una instrucción de código se pueden resumir de la siguiente manera:
+
+    - Ejemplo de uso: const sumar = (a, b) => a + b;
+
+Si existe el caso en el que tenemos una sola línea de instrucción que tiene que devolver algo "return" para que lo haga se deberá de poner entre paréntesis. 
+
+    - Ejemplo de uso: const crearPersona = (nombre, apellido) => ({nombre, apellido});
+    - Esta función devolverá un objeto literal con los parámetros pasados a la función.
+
+Cuándo se quiere obtener todos los argumentos que se le pasen cómo parámetro a una función de flecha se debe usar el parámetro rest. 
+
+    - Ejemplo de uso: const imprimeArgumentos = (...args) => {
+        console.log( args );
+    }
+
+    - No pueden haber más parámetros detrás del parámetro rest. Delante no hay problema.
+    - Ejemplo de uso 2: const imprimeArgumentos = (edad, ..args) {
+        console.log({edad, args});
+    }
+
+    - Importante tener en cuenta que si se indica un argumento delante del parámetro rest este no se tendrá en cuenta en la obtención de los mismos ya que se indicó por separado.
+
+## ¿Cómo asignar a variables los valores de un array / arreglo? 
+
+En la definición de las variables se hará dentro de corchetes y las posiciones de los valores se asignarán a las variables en el órden definido. 
+
+    -
+        const obtenerArgumentos = (..args) => ({args});
+
+## ¿Cómo devolver un objeto literal en una función? 
+
+Se debe de indicar un return con las llaves de un objeto literal, algo cómo esto: return { información objeto }.
+
+    - Ejemplo de uso: return {
+        propiedad1: valor1
+        propiedad2: valor2
+    }
+
